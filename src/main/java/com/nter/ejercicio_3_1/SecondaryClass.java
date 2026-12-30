@@ -1,0 +1,11 @@
+package com.nter.ejercicio_3_1;
+
+import org.springframework.boot.CommandLineRunner;
+
+public class SecondaryClass implements CommandLineRunner {
+
+    @Override
+    public void run(String... args) throws Exception {
+        System.out.println("Hola desde la clase secundaria");
+    }
+}
