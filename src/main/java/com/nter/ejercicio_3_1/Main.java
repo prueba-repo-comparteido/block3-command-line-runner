@@ -7,5 +7,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class Main {
     public static void main(String[] args) {
         SpringApplication.run(Main.class, args);
+
+        /*
+            Se ejecuta en ese orden porque @PostConstruct se ejecuta durante la
+            creación de cada Bean y CommandLineRunner después del arranque
+         */
     }
 }
